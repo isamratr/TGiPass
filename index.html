@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Telangana Investments — Announced vs Delivered (TG-iPASS)</title>
-<!-- share preview: made by claude miscs/share-images -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tgipass.vercel.app/">
 <meta property="og:title" content="తెలంగాణ పెట్టుబడులు: ప్రకటించినవి, వచ్చినవి">
@@ -14,7 +13,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="te_IN">
 <meta name="twitter:card" content="summary_large_image">
-<!-- /share preview -->
 <meta name="description" content="Investments announced at Davos 2024–2026, BioAsia 2024–2026, US/Korea, Japan and the Global Summit 2025, checked against TG-iPASS approvals.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -382,7 +380,6 @@ footer b{color:var(--accent)}
 </head>
 <body>
 
-<!-- ================= HERO ================= -->
 <header class="hero" id="home">
   <div class="art">
     <div class="ab u r-top" style="--x:57;--y:61">
@@ -440,20 +437,17 @@ footer b{color:var(--accent)}
   </div>
 </header>
 
-<!-- ================= BAR ================= -->
 <div class="bar"><div class="art wide">
   <span>Announced <span class="g">vs invested</span></span>
   <a class="mid" href="#statement"><span>Scroll down</span><i><svg viewBox="0 0 13 13" fill="none" stroke="#003135" stroke-width="1.6"><path d="M6.5 2v9M2.5 7l4 4 4-4"/></svg></i></a>
   <span class="g">Live in details</span>
 </div></div>
 
-<!-- ================= STATEMENT ================= -->
 <section class="statement" id="statement">
   <p class="stmt" id="stmt"></p>
   <p class="subline">"Investment came" counts only TG-iPASS approvals for the same company.<br><em>Approval is not proof of production.</em></p>
 </section>
 
-<!-- ================= TRUST PANEL ================= -->
 <section id="panel">
   <div class="panel">
     <div style="position:relative">
@@ -483,7 +477,6 @@ footer b{color:var(--accent)}
   </div>
 </section>
 
-<!-- ================= 01 EVENTS ================= -->
 <section class="sec" id="events"><div class="art">
   <div class="sh"><h3><small>(01)</small>By Event</h3><p>Pick an event to filter the numbers, charts and table below.</p></div>
   <div class="seg dark js-seg" id="evSeg" style="margin-bottom:calc(20 * var(--u));max-width:100%;overflow-x:auto"><span class="pill"></span></div>
@@ -509,7 +502,6 @@ footer b{color:var(--accent)}
   </div>
 </div></section>
 
-<!-- ================= 02 EXPLORER ================= -->
 <section class="sec" id="explorer"><div class="art">
   <div class="sh"><h3><small>(02)</small>Companies</h3><p>Every company announced, with what was announced next to what was delivered in TG-iPASS. Click a row to compare.</p></div>
   <div class="box">
@@ -521,15 +513,12 @@ footer b{color:var(--accent)}
   </div>
 </div></section>
 
-<!-- ================= 03 NOTES ================= -->
 <section class="sec" id="method"><div class="art">
   <div class="sh"><h3><small>(03)</small>Notes</h3><p>How to read the numbers.</p></div>
   <div class="box"><details open><summary>About this data</summary><ul>
     <li>"Investment announced" is the government's headline figure for each event (Davos 2024–2026, BioAsia 2024–2026, US/Korea 2024, Japan 2025, Global Summit 2025). BioAsia 2025 uses ₹5,445 Cr for the 11 Green Pharma City MoUs; Davos 2026 uses “nearly ₹30,000 Cr”.</li>
-    <li>"Investment came / invested" counts only TG-iPASS approvals for the same company (the Invested column on each event sheet).</li>
-    <li>Company-wise announced amounts add up to less than the headline totals, because many announcements did not state an amount ("Not stated").</li>
-    <li>Group companies doing something else, and companies with a similar name, are listed under "What was delivered" but not counted.</li>
-    <li>TG-iPASS records approvals, not whether production has started. Power, renewable and IT/GCC projects are mostly cleared outside TG-iPASS.</li><li>On the BioAsia and Davos 2026 rows, approvals from financial years that ended before the announcement are listed but not counted (status “No approval after announcement”).</li><li>TG-iPASS unit lists re-checked on 9 Dec 2026: 8,317 approved units for FY 2023-24 to 2026-27 (1,536 in FY 2026-27). Every approval counted here is still listed.</li><li>TG-iPASS also shows 1,202 “under implementation” units worth ₹9,09,731 Cr (up from ₹1,47,006 Cr on 16 Nov 2026). The portal gives no company list for these, so they are not counted.</li>
+    <li>"Investment came / invested" counts only TG-iPASS approvals for the same company.</li>
+    <li>TG-iPASS records approvals, not whether production has started. Power, renewable and IT/GCC projects are mostly cleared outside TG-iPASS.</li><li>TG-iPASS also shows 1,202 “under implementation” units worth ₹9,09,731 Cr (up from ₹1,47,006 Cr on 16 Nov 2026). No company list has been published for these.</li>
   </ul></details></div>
 </div></section>
 
@@ -566,7 +555,7 @@ const CLS = [
   {k: 'BRS-era project', short: 'BRS-era', c: 'c-brs', col: '#0FA4AF'},
   {k: 'New project (after Dec 2023)', short: 'New', c: 'c-new', col: '#024950'},
   {k: 'Expansion by a company already in Telangana', short: 'Expansion', c: 'c-exp', col: '#AFDDE5'},
-  {k: 'Unclear – not verified', short: 'Unclear', c: 'c-unc', col: '#ffffff'},
+  {k: 'Unclear', short: 'Unclear', c: 'c-unc', col: '#ffffff'},
 ];
 const st = {ev: 'ALL', scale: 'lin', res: '', q: '', sort: {k: null, dir: 1}, open: new Set(), cls: '', fy: '', uq: '', usort: {k: 'investment', dir: -1}, uopen: new Set(), metric: 'investment', arch: true};
 
